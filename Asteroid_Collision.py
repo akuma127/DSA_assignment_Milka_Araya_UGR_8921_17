@@ -16,4 +16,13 @@ class Solution:
             if alive:
                 stack.append(asteroid)
         return stack
-        
+
+
+def show(n):
+    if n == 0:
+      return
+    print("down", n)
+    show(n - 1)
+    print("up", n)
+  
+show(3)
